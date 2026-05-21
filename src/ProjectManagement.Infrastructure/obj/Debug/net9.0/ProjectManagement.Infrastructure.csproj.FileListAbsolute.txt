@@ -1,0 +1,17 @@
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Infrastructure.deps.json
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Infrastructure.runtimeconfig.json
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Infrastructure.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Infrastructure.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Domain.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\bin\Debug\net9.0\ProjectManagement.Domain.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.AssemblyInfo.cs
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectM.60AD468C.Up2Date
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\refint\ProjectManagement.Infrastructure.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ProjectManagement.Infrastructure.genruntimeconfig.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Infrastructure\obj\Debug\net9.0\ref\ProjectManagement.Infrastructure.dll

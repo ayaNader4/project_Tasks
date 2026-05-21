@@ -1,0 +1,15 @@
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\bin\Debug\net9.0\ProjectManagement.Application.deps.json
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\bin\Debug\net9.0\ProjectManagement.Application.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\bin\Debug\net9.0\ProjectManagement.Application.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\bin\Debug\net9.0\ProjectManagement.Domain.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\bin\Debug\net9.0\ProjectManagement.Domain.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.csproj.AssemblyReference.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.AssemblyInfoInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.AssemblyInfo.cs
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.csproj.CoreCompileInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectM.6FAF72D3.Up2Date
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\refint\ProjectManagement.Application.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ProjectManagement.Application.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Application\obj\Debug\net9.0\ref\ProjectManagement.Application.dll

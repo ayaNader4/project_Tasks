@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Project\\ProjectManagement\\ProjectManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5F6A7-B8C9-0123-DEF0-123456789123}|src\\ProjectManagement.Infrastructure\\ProjectManagement.Infrastructure.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.infrastructure\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5F6A7-B8C9-0123-DEF0-123456789123}|src\\ProjectManagement.Infrastructure\\ProjectManagement.Infrastructure.csproj|solutionrelative:src\\projectmanagement.infrastructure\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|solutionrelative:src\\projectmanagement.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.application\\dtos\\tasks\\taskdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|solutionrelative:src\\projectmanagement.application\\dtos\\tasks\\taskdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|solutionrelative:src\\projectmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|solutionrelative:src\\projectmanagement.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\ProjectManagement\\ProjectManagement\\docs\\ProjectManagement.postman_collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docs\\ProjectManagement.postman_collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|solutionrelative:src\\projectmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ProjectManagement.API\\ProjectManagement.API.csproj|solutionrelative:src\\projectmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|c:\\project\\projectmanagement\\projectmanagement\\src\\projectmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F01234567891}|src\\ProjectManagement.Application\\ProjectManagement.Application.csproj|solutionrelative:src\\projectmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Infrastructure\\Repositories\\Repositories.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.Infrastructure\\Repositories\\Repositories.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Infrastructure\\Repositories\\Repositories.cs*",
+              "RelativeToolTip": "src\\ProjectManagement.Infrastructure\\Repositories\\Repositories.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:15:25.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.Application\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\Services\\TaskService.cs*",
+              "RelativeToolTip": "src\\ProjectManagement.Application\\Services\\TaskService.cs*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:14:40.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskDtos.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\DTOs\\Tasks\\TaskDtos.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.Application\\DTOs\\Tasks\\TaskDtos.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\DTOs\\Tasks\\TaskDtos.cs",
+              "RelativeToolTip": "src\\ProjectManagement.Application\\DTOs\\Tasks\\TaskDtos.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswBoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T10:13:53.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectManagement.postman_collection.json",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\docs\\ProjectManagement.postman_collection.json",
+              "RelativeDocumentMoniker": "docs\\ProjectManagement.postman_collection.json",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\docs\\ProjectManagement.postman_collection.json",
+              "RelativeToolTip": "docs\\ProjectManagement.postman_collection.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T09:55:13.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "src\\ProjectManagement.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T09:48:40.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.API\\Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "src\\ProjectManagement.API\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T09:42:08.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260521093644_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs",
+              "RelativeToolTip": "src\\ProjectManagement.Infrastructure\\Migrations\\20260521093644_InitialCreate.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T09:36:45.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\appsettings.json",
+              "RelativeToolTip": "src\\ProjectManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T09:32:20.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\ProjectManagement.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAawB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T09:11:20.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ProjectManagement.API\\Program.cs",
+              "ToolTip": "C:\\Project\\ProjectManagement\\ProjectManagement\\src\\ProjectManagement.API\\Program.cs",
+              "RelativeToolTip": "src\\ProjectManagement.API\\Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:52:25.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

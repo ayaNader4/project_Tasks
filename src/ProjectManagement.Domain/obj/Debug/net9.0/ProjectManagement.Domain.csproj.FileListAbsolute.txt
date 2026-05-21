@@ -1,0 +1,11 @@
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\bin\Debug\net9.0\ProjectManagement.Domain.deps.json
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\bin\Debug\net9.0\ProjectManagement.Domain.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\bin\Debug\net9.0\ProjectManagement.Domain.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.AssemblyInfoInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.AssemblyInfo.cs
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\refint\ProjectManagement.Domain.dll
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ProjectManagement.Domain.pdb
+C:\Project\ProjectManagement\ProjectManagement\src\ProjectManagement.Domain\obj\Debug\net9.0\ref\ProjectManagement.Domain.dll
